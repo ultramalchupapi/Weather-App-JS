@@ -9,10 +9,10 @@ let apiKey = '2fbe0e568c7032c2ecafafbd978c951c',
 apiUrl = 'https://api.openweathermap.org/data/2.5/weather?&units=metric&appid=';
 
 async function getWeather(cityName) {
-    let data = await fetch(apiUrl + apiKey + '&q=' + cityName);
-    let response = await data.json();
-
     try{
+        let data = await fetch(apiUrl + apiKey + '&q=' + cityName);
+        let response = await data.json();
+        
         if(response.weather[0].main == 'Clouds'){
         weatherIcon.innerHTML = `<i class="fa-solid fa-cloud-sun"></i>`
     }else if(response.weather[0].main == 'Rain'){
