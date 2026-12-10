@@ -5,6 +5,7 @@ let windSpeed = document.querySelector('.wind-speed');
 let weatherResult = document.querySelector('.weather-results')
 let weatherIcon = document.querySelector('.weather-icon');
 let humidity = document.querySelector('.humidity');
+let noSearchDisplay = document.querySelector('.no-search-display');
 let apiKey = '2fbe0e568c7032c2ecafafbd978c951c',
 apiUrl = 'https://api.openweathermap.org/data/2.5/weather?&units=metric&appid=';
 
